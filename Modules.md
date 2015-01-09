@@ -55,10 +55,29 @@ This concrete Java class subclasses from the `MessageCryptex` abstract class and
  * `CipherOutputStream encryptionOutputStream(SecretKey sharedKey, OutputStream output)`
  * `CipherInputStream decryptionInputStream(SecretKey sharedKey, inputStream input)`
 
+### Security Utilities
+This maven submodule provides Java utility classes that are used for general purpose security related tasks. Currently, there is only one utility class.
+
+#### `EncryptedPropertyConfigurer`
+This class overrides the functionality of the _[Spring Framework's](http://projects.spring.io/spring-framework/)_ `PropertyPlaceHolderConfigurer` class to handle encrypted properties. Each encrypted property must start with a "{AES-128}" prefix. The encrypted property values will be decrypted as the property file is read into memory. In addition to the methods implemented by the _Spring_ superclass, the following method is defined:
+ * `String encryptPropertyValue(String propertyValue)`
+
 ### Property Encryption
+This maven submodule provides a bash script and a Java class that can be used to encrypt sensitive property values (e.g. passwords, keys, etc.) in `.property` files.
 
+_Note, that the encryption uses a **not-so-secret** AES-128 key so the primary purpose of the encryption is to make it so that someone that opens the property file doesn't see the value in clear text. Someone that steals the property file and knows the key can easily decrypt the value of the encrypted properties._
 #### `PropertyEncryptor`
-
+This Java class simply contains a static main() method that uses the `EncryptedPropertyConfigurer` class to encrypt a property value using the default AES-128 key provided by that class. Here is an example of how to use the script:
+```
+$ encrypt-property.sh mypassword
+  Property Value: mypassword
+  Creating and initializing the encryption engine...
+  Creating a special output stream to do the work...
+  Reading from the input and writing to the encrypting output stream...
+  Purging any plaintext hanging around in memory...
+  Encrypted Value: {AES-128}UqlfuKDglzWM7VamTIb8XA==
+$
+```
 
 ### Certificate Management API
 
@@ -77,8 +96,3 @@ This concrete Java class subclasses from the `MessageCryptex` abstract class and
 #### `ClientCertificateGenerator`
 
 #### `ClientCertificateSigner`
-
-
-### Security Utilities
-
-#### `EncryptedPropertyConfigurer`

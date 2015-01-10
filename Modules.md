@@ -1,5 +1,5 @@
 ### Secure Messaging API
-This maven submodule defines the Java interfaces and abstract classes that define what is needed to send encrypted messages between different programs that are separated by _unsecured_ channels.
+This maven submodule provides the Java interfaces and abstract classes that define what is needed to send encrypted messages between different programs that are separated by _unsecured_ channels.
 
 #### `MessageEncryption`
 This Java interface defines the methods typically needed when sending an encrypted message or document. This includes the following functionality:
@@ -66,33 +66,68 @@ This class overrides the functionality of the _[Spring Framework's](http://proje
 This maven submodule provides a bash script and a Java class that can be used to encrypt sensitive property values (e.g. passwords, keys, etc.) in `.property` files.
 
 _Note, that the encryption uses a **not-so-secret** AES-128 key so the primary purpose of the encryption is to make it so that someone that opens the property file doesn't see the value in clear text. Someone that steals the property file and knows the key can easily decrypt the value of the encrypted properties._
+
 #### `PropertyEncryptor`
-This Java class simply contains a static main() method that uses the `EncryptedPropertyConfigurer` class to encrypt a property value using the default AES-128 key provided by that class. Here is an example of how to use the script:
-```
-$ encrypt-property.sh mypassword
-  Property Value: mypassword
-  Creating and initializing the encryption engine...
-  Creating a special output stream to do the work...
-  Reading from the input and writing to the encrypting output stream...
-  Purging any plaintext hanging around in memory...
-  Encrypted Value: {AES-128}UqlfuKDglzWM7VamTIb8XA==
-$
-```
+This Java class simply contains a static main() method that uses the `EncryptedPropertyConfigurer` class to encrypt a property value using the default AES-128 key provided by that class.
+
+#### Scripts
+The following `bash` scripts are included in this project:
+ * `encrypt-property.sh`
 
 ### Certificate Management API
+This maven submodule provides a Java abstract class that defines what is needed to authenticate clients with services and vice versa.
 
 #### `CertificateManager`
+This abstract Java class defines the methods typically needed when setting up a private certificate authority (CA) and managing the keys and certificates associated with it. This includes the following functionality:
+ * generating new public/private key pairs
+ * encoding and decoding keys and certificates
+ * streaming keys and certificates
 
+The following methods are implemented by this class:
+ * `KeyStore createPkcs12KeyStore(String keyName, char[] password, PrivateKey privateKey, X509Certificate certificate)`
+ * `KeyStore createPkcs12KeyStore(String keyName, char[] password, PrivateKey privateKey, List<X509Certificate> certificates)`
+ * `X509Certificate retrieveCertificate(KeyStore keyStore, String certificateName)`
+ * `PrivateKey retrievePrivateKey(KeyStore keyStore, String keyName, char[] password)`
+ * `String encodeKeyStore(KeyStore keyStore, char[] password)`
+ * `KeyStore decodeKeyStore(String base64String, char[] password)`
+ * `void saveKeyStore(OutputStream output, KeyStore keyStore, char[] password)`
+ * `KeyStore retrieveKeyStore(InputStream input, char[] password)`
 
 ### Certificate Management Providers
+This maven submodule provides algorithm specific implementations of the Java abstract class defined in the `java-certificate-management-api` submodule. Currently there is only one implementation.
 
 #### `RsaCertificateManager`
-
+This concrete Java class subclasses from the `CertificateManager` abstract class and uses _RSA-2048_ for public/private key encryption. The following methods are implemented by this class in addition to the ones inherited from the abstract superclass:
+ * `KeyPair generateKeyPair()`
+ * `X509Certificate createCertificateAuthority(PrivateKey privateKey, PublicKey publicKey, String subjectString, BigInteger serialNumber, long lifetime)`
+ * `PKCS10CertificationRequest createSigningRequest(PrivateKey privateKey, PublicKey publicKey, String subjectString)`
+ * `X509Certificate signCertificateRequest(PrivateKey caPrivateKey, X509Certificate caCertificate, PKCS10CertificationRequest request, BigInteger serialNumber, long lifetime)`
+ * `X509Certificate createCertificate(PrivateKey caPrivateKey, X509Certificate caCertificate, PublicKey publicKey, String subjectString, BigInteger serialNumber, long lifetime)`
+ * `String encodePublicKey(PublicKey key)`
+ * `PublicKey decodePublicKey(String pem)`
+ * `String encodeSigningRequest(PKCS10CertificationRequest csr)`
+ * `PKCS10CertificationRequest decodeSigningRequest(String csr)`
+ * `String encodeCertificate(X509Certificate certificate)`
+ * `X509Certificate decodeCertificate(String pem)`
 
 ### Certificate Generation
+This maven submodule provides a bash script and some Java classes that can be used to generate certificate authorities and client certificates.
 
 #### `CertificateAuthorityGenerator`
+This Java class simply contains a static main() method that uses the `RsaCertificateManager` class to generate a new private certificate authority (CA).
 
 #### `ClientCertificateGenerator`
+This Java class simply contains a static main() method that uses the `RsaCertificateManager` class to generate a new client certificate.
 
 #### `ClientCertificateSigner`
+This Java class simply contains a static main() method that uses the `RsaCertificateManager` class to sign a certificate signing request (CSR).
+
+#### Scripts
+The following `bash` scripts are included in this project:
+ * `generate-certificate-authority.sh`
+ * `view-keystore.sh`
+ * `extract-public-certificate.sh`
+ * `generate-client-certificate.sh`
+ * `view-certificate.sh`
+ * `view-signing-request.sh`
+ * `sign-client-certificate.sh`

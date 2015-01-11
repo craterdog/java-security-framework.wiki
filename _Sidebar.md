@@ -21,6 +21,7 @@
 
  * [Property Encryption](https://github.com/craterdog/java-security-framework/wiki/modules#property-encryption)
    * [`PropertyEncryptor`](https://github.com/craterdog/java-security-framework/wiki/modules#propertyencryptor)
+   * [Encryption Scripts](https://github.com/craterdog/java-security-framework/wiki/modules#encryption-scripts)
 
  * [Certificate Management API](https://github.com/craterdog/java-security-framework/wiki/modules#certificate-management-api)
    * [`CertificateManager`](https://github.com/craterdog/java-security-framework/wiki/modules#certificatemanager)
@@ -32,3 +33,4 @@
    * [`CertificateAuthorityGenerator`](https://github.com/craterdog/java-security-framework/wiki/modules#certificateauthoritygenerator)
    * [`ClientCertificateGenerator`](https://github.com/craterdog/java-security-framework/wiki/modules#clientcertificategenerator)
    * [`ClientCertificateSigner`](https://github.com/craterdog/java-security-framework/wiki/modules#clientcertificatesigner)
+   * [Certificate Scripts](https://github.com/craterdog/java-security-framework/wiki/modules#certificate-scripts)

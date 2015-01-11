@@ -70,7 +70,7 @@ _Note, that the encryption uses a **not-so-secret** AES-128 key so the primary p
 #### `PropertyEncryptor`
 This Java class simply contains a static main() method that uses the `EncryptedPropertyConfigurer` class to encrypt a property value using the default AES-128 key provided by that class.
 
-#### Scripts
+#### Encryption Scripts
 The following `bash` scripts are included in this project:
  * `encrypt-property.sh`
 
@@ -122,7 +122,7 @@ This Java class simply contains a static main() method that uses the `RsaCertifi
 #### `ClientCertificateSigner`
 This Java class simply contains a static main() method that uses the `RsaCertificateManager` class to sign a certificate signing request (CSR).
 
-#### Scripts
+#### Certificate Scripts
 The following `bash` scripts are included in this project:
  * `generate-certificate-authority.sh`
  * `view-keystore.sh`

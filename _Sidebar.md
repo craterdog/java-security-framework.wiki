@@ -16,6 +16,9 @@
  * [Secure Messaging Providers](https://github.com/craterdog/java-security-framework/wiki/modules#secure-messaging-providers)
    * [`RsaAesMessageCryptex`](https://github.com/craterdog/java-security-framework/wiki/modules#rsaaesmessagecryptex)
 
+ * [Security Utilities](https://github.com/craterdog/java-security-framework/wiki/modules#security-utilities)
+   * [`EncryptedPropertyConfigurer`](https://github.com/craterdog/java-security-framework/wiki/modules#encryptedpropertyconfigurer)
+
  * [Property Encryption](https://github.com/craterdog/java-security-framework/wiki/modules#property-encryption)
    * [`PropertyEncryptor`](https://github.com/craterdog/java-security-framework/wiki/modules#propertyencryptor)
 
@@ -29,6 +32,3 @@
    * [`CertificateAuthorityGenerator`](https://github.com/craterdog/java-security-framework/wiki/modules#certificateauthoritygenerator)
    * [`ClientCertificateGenerator`](https://github.com/craterdog/java-security-framework/wiki/modules#clientcertificategenerator)
    * [`ClientCertificateSigner`](https://github.com/craterdog/java-security-framework/wiki/modules#clientcertificatesigner)
-
- * [Security Utilities](https://github.com/craterdog/java-security-framework/wiki/modules#security-utilities)
-   * [`EncryptedPropertyConfigurer`](https://github.com/craterdog/java-security-framework/wiki/modules#encryptedpropertyconfigurer)

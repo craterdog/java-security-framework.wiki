@@ -59,7 +59,7 @@ The following example code demonstrates how to create an encrypted message:
     logger.info("Receiver decrypting the request using the session key...");
     ByteArrayOutputStream decryptedOutput = new ByteArrayOutputStream();
     cryptex.decryptStream(sessionKey, encryptedInput, decryptedOutput);
-    logger.info("The decrypted request is: {}", new String(decryptedOutput.toByteArray()));
+    logger.info("The decrypted request is: \"{}\"", new String(decryptedOutput.toByteArray()));
 
     logger.info("Receiver handling the request and preparing the response...");
     String response = "This is the response...";
@@ -78,7 +78,7 @@ The following example code demonstrates how to create an encrypted message:
     logger.info("Sender decrypting the response using the session key...");
     ByteArrayOutputStream decryptedOutput = new ByteArrayOutputStream();
     cryptex.decryptStream(sessionKey, encryptedInput, decryptedOutput);
-    logger.info("The decrypted response is {}", new String(decryptedOutput.toByteArray()));
+    logger.info("The decrypted response is: \"{}\"", new String(decryptedOutput.toByteArray()));
 ```
 
 It will print the following output:

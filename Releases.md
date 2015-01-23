@@ -1,13 +1,14 @@
-### Release 3.3 (January 2015)
+### Release 3.4 (January 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.3%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-security-framework/3.3/index.html)
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.4%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-security-framework/3.4/index.html)
  * [Issue Tracking](https://github.com/craterdog/java-security-framework/issues?q=milestone%3A%22January+2015%22)
 
 #### Summary of Changes
-This was a bug fix release. The following changes were made:
+This was primarily a bug fix release. The following changes were made:
  * The added _salt_ string was removed from the `String hashString(String string)` method in the `RsaAesMessageCryptex` class to make it a true SHA256 hash value.
+ * The `pom.xml` files were updated to reference the latest parent POMs which in turn reference the latest (or very nearly latest) versions of the modules they depend on.
 
 ### Release 3.2 (December 2014)
 

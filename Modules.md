@@ -1,3 +1,57 @@
+### Digital Notary API
+This maven submodule provides the Java interfaces and abstract classes that define what is needed to digitally _sign_ and _verify_ documents.
+
+#### `Watermark`
+This Java class defines the attributes that make up a digital watermark. A watermark is used to define the lifetime of a document and the version of the signing algorithm used to sign it. It consists of the following attributes:
+ * `String signingAlgorithm`
+ * `int majorVersion`
+ * `int minorVersion`
+ * `DateTime creationTimestamp`
+ * `DateTime expirationTimestamp`
+
+#### `NotaryKey`
+This Java class defines the attributes that make up a notary key. The key is made up of two parts: a private _notarization key_ that is used to sign documents; and a public _verification key_ that is used to verify the signatures (seals) of documents. It consists of the following attributes:
+ * `Tag keyId`
+ * `PrivateKey signingKey`
+ * `PublicKey verificationKey`
+ * `Watermark watermark`
+
+#### `DigitalSeal`
+This Java class defines the attributes that make up a digital seal that notarizes a document. The seal guarantees the authenticity of the document. Neither the document nor the seal can be modified without invalidating the seal. It consists of the following attributes:
+ * `Tag notaryKeyId`
+ * `String sha256VerificationKeyHash`
+ * `DateTime timestamp`
+ * `String documentType`
+ * `String documentSignature`
+
+#### `Notarization`
+This Java interface defines the methods typically needed when notarizing or verifying a document. This includes the following functionality:
+ * generating new notary keys
+ * generating and verifying watermarks
+ * notarizing and verifying documents
+
+The following methods are defined:
+ * `NotaryKey generateNotaryKey()`
+ * `Watermark generateWatermark(int secondsToLive)`
+ * `boolean watermarkIsValid(Watermark watermark)`
+ * `DigitalSeal notarizeDocument(String documentType, String document, NotaryKey notaryKey)`
+ * `boolean documentIsValid(String document, DigitalSeal seal, PublicKey verificationKey)`
+ * `DigitalSeal notarizeDocument(String documentType, SmartObject document, NotaryKey notaryKey)`
+ * `boolean documentIsValid(SmartObject document, DigitalSeal seal, PublicKey verificationKey)`
+
+### Digital Notary Providers
+This maven submodule provides algorithm specific implementations of the Java interfaces defined in the `java-digital-notary-api` submodule. Currently there is only one implementation.
+
+#### `RsaDigitalNotary`
+This concrete Java class implements the `Notarization` interface and uses _RSA-2048_ for public/private key signing and verification. The following methods are implemented by this class:
+ * `NotaryKey generateNotaryKey()`
+ * `Watermark generateWatermark(int secondsToLive)`
+ * `boolean watermarkIsValid(Watermark watermark)`
+ * `DigitalSeal notarizeDocument(String documentType, String document, NotaryKey notaryKey)`
+ * `boolean documentIsValid(String document, DigitalSeal seal, PublicKey verificationKey)`
+ * `DigitalSeal notarizeDocument(String documentType, SmartObject document, NotaryKey notaryKey)`
+ * `boolean documentIsValid(SmartObject document, DigitalSeal seal, PublicKey verificationKey)`
+
 ### Secure Messaging API
 This maven submodule provides the Java interfaces and abstract classes that define what is needed to send encrypted messages between different programs that are separated by _unsecured_ channels.
 

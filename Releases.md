@@ -1,3 +1,15 @@
+### Release 3.5 (February 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.5%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-security-framework/3.5/index.html)
+ * [Issue Tracking](https://github.com/craterdog/java-security-framework/issues?q=milestone%3A%22February+2015%22)
+
+#### Summary of Changes
+The following changes were made in this release:
+ * A new set of interfaces and data classes is provided in a new [`java-digital-notary-api`](https://github.com/craterdog/java-security-framework/wiki/modules#digital-notary-api) module.
+ * An RSA based provider that implements the new interface in a new [`java-digital-notary-providers`](https://github.com/craterdog/java-security-framework/wiki/modules#digital-notary-providers) module.
+
 ### Release 3.4 (January 2015)
 
 #### Quick Links

@@ -1,10 +1,66 @@
 This page provides simple coding examples for each of the submodules:
+ * [Digital Notarization and Verification](#digital-notarization-and-verification)
  * [Secure Messaging](#secure-messaging)
  * [Property Encryption](#property-encryption)
  * [Certificate Management](#certificate-management)
  * [Certificate Generation](#certificate-generation)
 
 The generated output for each example is also shown.
+
+### Digital Notarization and Verification
+The following example code demonstrates how to do digital notarization and verification:
+
+```java
+    logger.info("  Generating a new notary key...");
+    Notarization notary = new RsaDigitalNotary();
+    NotaryKey notaryKey = notary.generateNotaryKey();
+
+    logger.info("  Notarizing a string document...");
+    String documentType = "Test Document";
+    String stringDocument = "This document MUST be notarized!";
+    DigitalSeal seal = notary.notarizeDocument(documentType, stringDocument, notaryKey);
+    logger.info("  The digital seal: " + seal.toString("  "));
+
+    logger.info("  Verifying the notary seal...");
+    PublicKey verificationKey = notaryKey.verificationKey;
+    assertTrue("  Invalid notary seal.", notary.documentIsValid(stringDocument, seal, verificationKey));
+
+    logger.info("  Generating a new watermark...");
+    Watermark watermark = notary.generateWatermark(Notarization.VALID_FOR_ONE_YEAR);
+    logger.info("  The watermark: " + watermark.toString("  "));
+
+    logger.info("  Notarizing a smart document...");
+    documentType = "Watermark";
+    seal = notary.notarizeDocument(documentType, watermark, notaryKey);
+
+    logger.info("  Verifying the notary seal...");
+    assertTrue("  Invalid notary seal.", notary.documentIsValid(watermark, seal, verificationKey));
+```
+
+It will generate the following output:
+
+```
+  Generating a new notary key...
+  Notarizing a string document...
+  The digital seal: {
+    "notaryKeyId" : "MN295R9TW4K3BA7HP6F2Z5SFDNB2RNPW",
+    "sha256VerificationKeyHash" : "X3B9TXTD31RR0MAKRJ2JSMF501342GA9TMRJKG9DWT8P7K9CBYM0",
+    "timestamp" : "2015-02-01T16:59:47.126Z",
+    "documentType" : "Test Document",
+    "documentSignature" : "FZPAQVZZRFAPR0A8R8H7ZW2C7FJQ1S4LM224BWDWHW88RZQG3NB17J4FK8BTGSQ5H1AYA4WX5SN6R78AV97RY0W2DY0LR640Q9Z8VYQMW0LMG2P9D6TN2MY1A5QXDQSTQZQZGN2TPG6B9X43P3VFH2RFNTYAVTZPMF8205ZDRADJFGJ1X3L0N0LCRCZ59N0L953N53V183K2JWDL062ZCGBBHDTNJZ9X7DFK7NRYWQ1X4BJ4B7MCASK0RAASBR2QLGL8WAAG2B2Q7BMT02M4L2MD1CS4LP95H7VKFJKTJA02W4LH53WV2WKZXPRZ13HL93J983A9VK0C48VAAS85D21HGHQQMTS83V2FXHX42AH9YNSGLRRBJJWDFRG6569H5B05RGNWQ6M4W9QKXKSCTDPD38"
+  }
+  Verifying the notary seal...
+  Generating a new watermark...
+  The watermark: {
+    "signingAlgorithm" : "SHA1withRSA",
+    "majorVersion" : 1,
+    "minorVersion" : 0,
+    "creationTimestamp" : "2015-02-01T16:59:47.233Z",
+    "expirationTimestamp" : "2016-02-01T16:59:47.233Z"
+  }
+  Notarizing a smart document...
+  Verifying the notary seal...
+```
 
 ### Secure Messaging
 The following example code demonstrates how to create an encrypted message:
@@ -81,7 +137,7 @@ The following example code demonstrates how to create an encrypted message:
     logger.info("The decrypted response is: \"{}\"", new String(decryptedOutput.toByteArray()));
 ```
 
-It will print the following output:
+It will generate the following output:
 ```
 Sender generating shared session key...
 Sender encrypting session key...
@@ -116,7 +172,7 @@ The following example code demonstrates various aspects of property encryption:
 TBD
 ```
 
-It will print the following output:
+It will generate the following output:
 ```
 TBD
 ```
@@ -128,7 +184,7 @@ The following example code demonstrates various aspects of certificate managemen
 TBD
 ```
 
-It will print the following output:
+It will generate the following output:
 ```
 TBD
 ```
@@ -140,7 +196,7 @@ The following example code demonstrates how to generate certificates:
 TBD
 ```
 
-It will print the following output:
+It will generate the following output:
 ```
 TBD
 ```

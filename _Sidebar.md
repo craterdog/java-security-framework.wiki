@@ -8,6 +8,15 @@
    * [Release Notes](https://github.com/craterdog/java-security-framework/wiki/releases)
    * [Contributing to the Project](https://github.com/craterdog/java-security-framework/wiki/getting-started#contributing-to-the-project)
 
+ * [Digital Notary API](https://github.com/craterdog/java-security-framework/wiki/modules#digital-notary-api)
+   * [`Watermark`](https://github.com/craterdog/java-security-framework/wiki/modules#watermark)
+   * [`DigitalSeal`](https://github.com/craterdog/java-security-framework/wiki/modules#digitalseal)
+   * [`NotaryKey`](https://github.com/craterdog/java-security-framework/wiki/modules#notarykey)
+   * [`Notarization`](https://github.com/craterdog/java-security-framework/wiki/modules#notarization)
+
+ * [Digital Notary Providers](https://github.com/craterdog/java-security-framework/wiki/modules#digital-notary-providers)
+   * [`RsaDigitalNotary`](https://github.com/craterdog/java-security-framework/wiki/modules#rsadigitalnotary)
+
  * [Secure Messaging API](https://github.com/craterdog/java-security-framework/wiki/modules#secure-messaging-api)
    * [`MessageEncryption`](https://github.com/craterdog/java-security-framework/wiki/modules#messageencryption)
    * [`MessageDecryption`](https://github.com/craterdog/java-security-framework/wiki/modules#messagedecryption)

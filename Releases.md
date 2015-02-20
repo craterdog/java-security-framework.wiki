@@ -1,8 +1,8 @@
-### Release 3.5 (February 2015)
+### Release 3.6 (February 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.5%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-security-framework/3.5/index.html)
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.6%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-security-framework/3.6/index.html)
  * [Issue Tracking](https://github.com/craterdog/java-security-framework/issues?q=milestone%3A%22February+2015%22)
 
 #### Summary of Changes

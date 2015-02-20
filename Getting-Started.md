@@ -3,9 +3,29 @@ To get started using these classes, include the following dependency in your mav
 
 ```xml
     <dependency>
+        <groupId>com.craterdog</groupId>
+        <artifactId>java-primitive-types</artifactId>
+        <version>3.4</version>
+    </dependency>
+    <dependency>
+        <groupId>com.craterdog</groupId>
+        <artifactId>java-smart-objects</artifactId>
+        <version>3.3</version>
+    </dependency>
+    <dependency>
         <groupId>com.craterdog.java-security-framework</groupId>
-        <artifactId>java-secure-messaging-api</artifactId>  <!-- or whichever module -->
-        <version>x.y</version>
+        <artifactId>java-digital-notary-api</artifactId>
+        <version>3.6</version>
+    </dependency>
+    <dependency>
+        <groupId>com.craterdog.java-security-framework</groupId>
+        <artifactId>java-secure-messaging-api</artifactId>
+        <version>3.6</version>
+    </dependency>
+    <dependency>
+        <groupId>com.craterdog.java-security-framework</groupId>
+        <artifactId>java-certificate-management-api</artifactId>
+        <version>3.6</version>
     </dependency>
 ```
 

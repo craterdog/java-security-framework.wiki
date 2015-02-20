@@ -1,5 +1,5 @@
 ### Maven Dependencies
-To get started using these classes, include the following dependency in your maven pom.xml file:
+To get started using these classes, include the following dependencies in your maven pom.xml file:
 
 ```xml
     <dependency>
@@ -19,12 +19,27 @@ To get started using these classes, include the following dependency in your mav
     </dependency>
     <dependency>
         <groupId>com.craterdog.java-security-framework</groupId>
+        <artifactId>java-digital-notary-providers</artifactId>
+        <version>3.6</version>
+    </dependency>
+    <dependency>
+        <groupId>com.craterdog.java-security-framework</groupId>
         <artifactId>java-secure-messaging-api</artifactId>
         <version>3.6</version>
     </dependency>
     <dependency>
         <groupId>com.craterdog.java-security-framework</groupId>
+        <artifactId>java-secure-messaging-providers</artifactId>
+        <version>3.6</version>
+    </dependency>
+    <dependency>
+        <groupId>com.craterdog.java-security-framework</groupId>
         <artifactId>java-certificate-management-api</artifactId>
+        <version>3.6</version>
+    </dependency>
+    <dependency>
+        <groupId>com.craterdog.java-security-framework</groupId>
+        <artifactId>java-certificate-management-providers</artifactId>
         <version>3.6</version>
     </dependency>
 ```

@@ -1,3 +1,19 @@
+### Release 3.10 (March 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.10%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-security-framework/3.10/index.html)
+ * [Issue Tracking](https://github.com/craterdog/java-security-framework/issues?q=milestone%3A%22March+2015%22)
+
+#### Summary of Changes
+The following changes were made in this release:
+ * Added support to allow serializing and deserializing the notary keys using JSON.
+ * Added the ability to encode and decode private keys using a password.
+ * Replaced explicit uses of the commons `Base64` class with the craterdog `Base64Utils` class.
+ * Added new `CertificateManager` `splitPrivateKey` and `mergePrivateKey` methods.
+ * Fixed the bugs in the `ClientCertificateGenerator` and `ClientCertificateSigner` classes where the password file was being read incorrectly.
+ * Added a new `generate-signing-request.sh` script that makes it easy to generate a new certificate signing request (CSR).
+
 ### Release 3.6 (February 2015)
 
 #### Quick Links

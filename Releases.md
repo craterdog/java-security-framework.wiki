@@ -1,3 +1,12 @@
+### Release 3.11 (April 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.11%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-security-framework/3.11/index.html)
+
+#### Summary of Changes
+The focus of this release was to migrate this framework to depend on the latest version (1.52) of the bouncycastle.org libraries.
+
 ### Release 3.10 (March 2015)
 
 #### Quick Links

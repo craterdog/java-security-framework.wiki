@@ -1,3 +1,14 @@
+### Release 3.12 (June 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.12%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-security-framework/3.12/index.html)
+
+#### Summary of Changes
+The following changes were made in this release:
+ * Updated parent pom dependencies to version 3.12.
+ * Updated the pom.xml dependencies to the latest versions of the craterdog `java-primitive-types` (3.5) and `java-smart-objects` (3.6) projects.
+
 ### Release 3.11 (April 2015)
 
 #### Quick Links

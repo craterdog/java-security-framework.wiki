@@ -1,69 +1,10 @@
 This page provides simple coding examples for each of the submodules:
- * [Digital Notarization and Verification](#digital-notarization-and-verification)
  * [Secure Messaging](#secure-messaging)
  * [Property Encryption](#property-encryption)
  * [Certificate Management](#certificate-management)
  * [Certificate Generation](#certificate-generation)
 
 The generated output for each example is also shown.
-
-### Digital Notarization and Verification
-The following example code demonstrates how to do digital notarization and verification:
-
-```java
-    logger.info("  Generating a new notary key...");
-    Notarization notary = new RsaDigitalNotary();
-    NotaryKey notaryKey = notary.generateNotaryKey();
-
-    logger.info("  Notarizing a string document...");
-    String documentType = "Test Document";
-    String stringDocument = "This document MUST be notarized!";
-    DigitalSeal seal = notary.notarizeDocument(documentType, stringDocument, notaryKey);
-    logger.info("  The digital seal: " + seal.toString("  "));
-
-    logger.info("  Verifying the notary seal...");
-    PublicKey verificationKey = notaryKey.verificationKey;
-    assertTrue("  Invalid notary seal.", notary.documentIsValid(stringDocument, seal, verificationKey));
-
-    logger.info("  Generating a new watermark...");
-    Watermark watermark = notary.generateWatermark(Notarization.VALID_FOR_ONE_YEAR);
-    logger.info("  The watermark: " + watermark.toString("  "));
-
-    logger.info("  Notarizing a smart document...");
-    documentType = "Watermark";
-    seal = notary.notarizeDocument(documentType, watermark, notaryKey);
-
-    logger.info("  Verifying the notary seal...");
-    assertTrue("  Invalid notary seal.", notary.documentIsValid(watermark, seal, verificationKey));
-```
-
-It will generate the following output:
-
-```
-  Generating a new notary key...
-  Notarizing a string document...
-  The digital seal: {
-    "attributes" : {
-      "notaryKeyId" : "HPML980CC48ZKR09A35CP8HVQG72LVJB",
-      "sha256VerificationKeyHash" : "VF16X3NGTRFYV6LRWVGBCPGS6853C0VG1HCVX08RF2KM5MXV2CCH",
-      "timestamp" : "2015-02-20T18:27:18.012Z",
-      "documentType" : "Test Document",
-      "documentSignature" : "761FQM2LMFA07LPDRS2KT9805KTVZ947T4XR2162229C622S3NFV4D3ST59V03QV3MYJRQZH0T4ADHX7VHNG7LNYC1KAK80M9GWQ833GMFLFH3W4051G6QY4FYF8N4SSSF0V9KZ75DKJK4YTZ5A7HA89ZWV3X1KBLM5JZ19YXLXZF6QNMHN0JL9AD57QBLNLR8QVD6TGDWCVXKKYJ65W5H0B4LGA0FSVD0XX0FQ5QJC0PZXN7C53D55Y6NXSQ1GC08G4DACDQJBZNLJM5X1WXJQCFLM5X0K6AKRSDQMMZ94A96PNMG6MNDF9RNB2M84PZYKV81K6LY3XHHQ6GZBVG2KH01PM0L8L2870ZQN78397VPDGKNKK6YRVN54346HQ5T0Z4HCMPKKXMYM9YGWQM6017M"
-    },
-    "notarySignature" : "DCBLCXM3HDMJWJH2SZP024KB2SLYQLWNX9NDY8WWSN7KAR2YS981RNHB4TLH8MTS1AQTNACPW3RBMQ39M4JNBYVXDMW1Z2JTDWH97M3T2XPJXY3Z22CFSVGLS2H85LWM12W0BCJM3TFTPP1LCYL2JRBPMCZ2AG662KLJ01LQHKJZH09B1LKLS07PBW5Z33KC6FGNR45HYAN4DYY5W6S31TYL339J7TDTN9CFKRD60B63QK4BQLXZV92PJP63G4F5Z38VTVCWC74FPNP9GCQKGZT4NF5A2GA61BX1450HVB1G8P9V32T491V4KVSM52HKBZJXHXLWQ2QM4YRN760W2V3AHS41T6G2KWDB8F917XKZSSJC941FFBA2N88J0AC2Z62BHPW931NXCFHWZ2F5HH6Z94"
-  }
-  Verifying the notary seal...
-  Generating a new watermark...
-  The watermark: {
-    "signingAlgorithm" : "SHA1withRSA",
-    "majorVersion" : 1,
-    "minorVersion" : 0,
-    "creationTimestamp" : "2015-02-20T18:27:18.080Z",
-    "expirationTimestamp" : "2016-02-20T18:27:18.080Z"
-  }
-  Notarizing a smart document...
-  Verifying the notary seal...
-```
 
 ### Secure Messaging
 The following example code demonstrates how to create an encrypted message:

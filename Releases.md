@@ -1,3 +1,15 @@
+### Release 3.16 (November 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.16%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-security-framework/3.16/index.html)
+
+#### Summary of Changes
+The following changes were made in this release:
+ * Updated parent pom dependencies to version 3.17.
+ * Removed the dependency on the _bouncy castle_ library from the `java-secure-messaging-providers` project.
+ * Added a new constructor for the `EncryptedPropertyConfigurer` class that takes in a _base 64_ encoded secret key.
+
 ### Release 3.15 (September 2015)
 
 #### Quick Links
@@ -16,8 +28,8 @@ The following changes were made in this release:
 
 #### Summary of Changes
 The following changes were made in this release:
- * Updated the dependencies on java-primitive-types to version 3.6.
- * Updated the dependencies on java-general-utilities to version 3.7.
+ * Updated the dependencies on `java-primitive-types` to version 3.6.
+ * Updated the dependencies on `java-general-utilities` to version 3.7.
 
 ### Release 3.13 (June 2015)
 

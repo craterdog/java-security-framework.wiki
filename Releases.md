@@ -1,8 +1,8 @@
-### Release 3.17 (November 2015)
+### Release 3.18 (November 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.17%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-security-framework/3.17/index.html)
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.18%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-security-framework/3.18/index.html)
 
 #### Summary of Changes
 The following changes were made in this release:
@@ -10,6 +10,7 @@ The following changes were made in this release:
  * Removed the dependency on the _bouncy castle_ library from the `java-secure-messaging-providers` project.
  * Added a new constructor for the `EncryptedPropertyConfigurer` class that takes in a _base 64_ encoded secret key.
  * Changed asymmetric encryption algorithm from "RSA/NONE/OAEPWithSHA256AndMGF1Padding" to "RSA/ECB/OAEPWithSHA-256AndMGF1Padding" since it is a supported standard Java algorithm.
+ * Changed the hashing algorithm from "SHA256" to "SHA-256" to be consistent with the standard java algorithm naming spec.
  * Removed calls to `logger.throwing(e);` since it causes errors with earlier versions of SLF4J.
 
 ### Release 3.15 (September 2015)

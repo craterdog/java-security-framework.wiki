@@ -6,7 +6,7 @@ like key generation, and encrypting and decrypting data. As with all low level f
 
 The _Crater Dog Technologies_™ Java Security Framework makes sensible choices for these algorithms based
 on the latest research around potential vulnerabilities. It provides a high level framework that is easy
-to use and very secure. This framework utilizes the Java security libraries provided by [bouncycastle](http://www.bouncycastle.org/) as the underlying implementation for some of the framework components. We encourage you to help them out by [donating](https://www.bouncycastle.org/donate/index.cgi) to their organization.
+to use and very secure. This framework utilizes the Java security libraries provided by [bouncycastle](https://www.bouncycastle.org/) as the underlying implementation for some of the framework components. We encourage you to help them out by [donating](https://www.bouncycastle.org/donate/index.cgi) to their organization.
 
 ### Highlighted Features
 The following highlights the main capabilities that this multi-module maven project provides:
@@ -22,4 +22,4 @@ _Crater Dog Technologies™_ would like to recognize and thank the following
 companies for their contributions to the development and testing of various
 components within this project:
 
- * _Blackhawk Network_ (http://blackhawknetwork.com)
+ * _Blackhawk Network_ (https://blackhawknetwork.com)

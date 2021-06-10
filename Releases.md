@@ -1,8 +1,8 @@
 ### Release 3.21 (June 2016)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.21%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-security-framework/3.21/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.21%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-security-framework/3.21/index.html)
 
 #### Summary of Changes
 The following changes were made in this release:
@@ -11,8 +11,8 @@ The following changes were made in this release:
 ### Release 3.20 (December 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.20%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-security-framework/3.20/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.20%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-security-framework/3.20/index.html)
 
 #### Summary of Changes
 The following changes were made in this release:
@@ -28,8 +28,8 @@ The following changes were made in this release:
 ### Release 3.15 (September 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.15%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-security-framework/3.15/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.15%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-security-framework/3.15/index.html)
 
 #### Summary of Changes
 The following changes were made in this release:
@@ -38,8 +38,8 @@ The following changes were made in this release:
 ### Release 3.14 (August 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.14%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-security-framework/3.14/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.14%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-security-framework/3.14/index.html)
 
 #### Summary of Changes
 The following changes were made in this release:
@@ -49,8 +49,8 @@ The following changes were made in this release:
 ### Release 3.13 (June 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.13%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-security-framework/3.13/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.13%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-security-framework/3.13/index.html)
 
 #### Summary of Changes
 The following changes were made in this release:
@@ -61,8 +61,8 @@ The following changes were made in this release:
 ### Release 3.11 (April 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.11%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-security-framework/3.11/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.11%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-security-framework/3.11/index.html)
 
 #### Summary of Changes
 The focus of this release was to migrate this framework to depend on the latest version (1.52) of the bouncycastle.org libraries.
@@ -70,8 +70,8 @@ The focus of this release was to migrate this framework to depend on the latest 
 ### Release 3.10 (March 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.10%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-security-framework/3.10/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.10%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-security-framework/3.10/index.html)
  * [Issue Tracking](https://github.com/craterdog/java-security-framework/issues?q=milestone%3A%22March+2015%22)
 
 #### Summary of Changes
@@ -86,8 +86,8 @@ The following changes were made in this release:
 ### Release 3.6 (February 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.6%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-security-framework/3.6/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.6%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-security-framework/3.6/index.html)
  * [Issue Tracking](https://github.com/craterdog/java-security-framework/issues?q=milestone%3A%22February+2015%22)
 
 #### Summary of Changes
@@ -98,8 +98,8 @@ The following changes were made in this release:
 ### Release 3.4 (January 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.4%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-security-framework/3.4/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.4%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-security-framework/3.4/index.html)
  * [Issue Tracking](https://github.com/craterdog/java-security-framework/issues?q=milestone%3A%22January+2015%22)
 
 #### Summary of Changes
@@ -110,8 +110,8 @@ This was primarily a bug fix release. The following changes were made:
 ### Release 3.2 (December 2014)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.2%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-security-framework/3.2/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-security-framework%7C3.2%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-security-framework/3.2/index.html)
 
 #### Summary of Changes
  * This is the first stable release of the `java-security-framework` project.

@@ -2,7 +2,7 @@
 
  * [Getting Started](https://github.com/craterdog/java-security-framework/wiki/getting-started)
    * [Maven Dependencies](https://github.com/craterdog/java-security-framework/wiki/getting-started#maven-dependencies)
-   * [Java Docs](http://craterdog.github.io/java-security-framework/latest/index.html)
+   * [Java Docs](https://craterdog.github.io/java-security-framework/latest/index.html)
    * [Code Examples](https://github.com/craterdog/java-security-framework/wiki/code-examples)
    * [FAQs](https://github.com/craterdog/java-security-framework/wiki/frequently-asked-questions)
    * [Release Notes](https://github.com/craterdog/java-security-framework/wiki/releases)

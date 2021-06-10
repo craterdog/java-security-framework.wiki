@@ -59,7 +59,7 @@ This concrete Java class subclasses from the `MessageCryptex` abstract class and
 This maven submodule provides Java utility classes that are used for general purpose security related tasks. Currently, there is only one utility class.
 
 #### `EncryptedPropertyConfigurer`
-This class overrides the functionality of the _[Spring Framework's](http://projects.spring.io/spring-framework/)_ `PropertyPlaceHolderConfigurer` class to handle encrypted properties. Each encrypted property must start with a "{AES-128}" prefix. The encrypted property values will be decrypted as the property file is read into memory. In addition to the methods implemented by the _Spring_ superclass, the following method is defined:
+This class overrides the functionality of the _[Spring Framework's](https://projects.spring.io/spring-framework/)_ `PropertyPlaceHolderConfigurer` class to handle encrypted properties. Each encrypted property must start with a "{AES-128}" prefix. The encrypted property values will be decrypted as the property file is read into memory. In addition to the methods implemented by the _Spring_ superclass, the following method is defined:
  * `String encryptPropertyValue(String propertyValue)`
 
 ### Property Encryption
